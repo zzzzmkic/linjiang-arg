@@ -1,0 +1,41 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: #333; font: 14px/1.85 "Microsoft YaHei", "PingFang SC", sans-serif; }
+a { color: #2255a4; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.top { background: #f6f8fb; border-bottom: 1px solid #e0e6ee; font-size: 12px; color: #888; }
+.top .in { max-width: 980px; margin: 0 auto; padding: 4px 12px; display: flex; justify-content: space-between; flex-wrap: wrap; }
+.head { max-width: 980px; margin: 0 auto; padding: 14px 12px; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.head .logo { font-size: 30px; font-weight: 700; color: #2459a6; letter-spacing: 1px; }
+.head .logo span { color: #d33; }
+.search { display: flex; }
+.search input { border: 2px solid #2459a6; border-right: 0; padding: 4px 8px; width: 240px; max-width: 50vw; font-size: 14px; outline: none; }
+.search button { border: 0; background: #2459a6; color: #fff; padding: 0 16px; font-size: 14px; cursor: pointer; font-family: inherit; }
+.wrap { max-width: 980px; margin: 0 auto; padding: 0 12px; }
+h1.title { font-size: 26px; margin: 14px 0 4px; font-weight: 400; border-bottom: 1px solid #ddd; padding-bottom: 8px; }
+h1.title small { font-size: 12px; color: #999; font-weight: 400; margin-left: 8px; }
+.tabs { font-size: 13px; border-bottom: 1px solid #ddd; margin-bottom: 12px; padding-bottom: 5px; color: #888; }
+.tabs a { color: #555; margin-right: 12px; }
+.content { font-size: 14.5px; line-height: 1.95; }
+.content h2 { font-size: 18px; border-left: 4px solid #2459a6; padding-left: 8px; margin: 22px 0 8px; font-weight: 700; }
+.content p { margin: 0 0 .8em; text-indent: 2em; }
+.info { float: right; width: 250px; border: 1px solid #d6dde8; background: #f9fbfd; font-size: 12.5px; line-height: 1.8; margin: 0 0 10px 16px; }
+.info .hd { background: #e8eff8; padding: 4px 8px; font-weight: 700; color: #2459a6; }
+.info table { width: 100%; border-collapse: collapse; }
+.info td { border-top: 1px solid #e6ebf2; padding: 4px 8px; vertical-align: top; }
+.info td:first-child { width: 72px; color: #777; }
+.hist { width: 100%; border-collapse: collapse; font-size: 13.5px; margin: 10px 0 16px; }
+.hist th, .hist td { border: 1px solid #dde4ee; padding: 6px 8px; text-align: left; vertical-align: top; }
+.hist th { background: #f2f6fb; color: #2459a6; }
+.oldver { border: 1px solid #d6dde8; background: #fbfcfe; padding: 12px 16px; margin: 12px 0; font-size: 14px; line-height: 1.95; }
+.oldver h3 { margin: 0 0 4px; font-size: 15px; color: #2459a6; }
+.oldver .by { font-size: 12px; color: #888; margin: 0 0 8px; }
+.oldver p { margin: 0 0 .6em; }
+.oldver ul { margin: 4px 0 0; padding-left: 1.4em; }
+.foot { max-width: 980px; margin: 24px auto 30px; padding: 12px; border-top: 1px solid #e5e5e5; font-size: 12px; color: #999; text-align: center; line-height: 1.9; }
+@media (max-width: 640px) {
+  .info { float: none; width: 100%; margin: 0 0 12px; }
+  h1.title { font-size: 21px; }
+  .head .logo { font-size: 24px; }
+  .hist { font-size: 12.5px; }
+  .hist th, .hist td { padding: 4px 5px; }
+}
