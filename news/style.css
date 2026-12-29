@@ -1,0 +1,36 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: #222; font: 15px/1.8 "Songti SC", "SimSun", serif; }
+a { color: #1a4e8a; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.top-bar { background: #f3f3f3; border-bottom: 1px solid #ddd; font: 12px/1.8 "Microsoft YaHei", sans-serif; color: #888; }
+.top-bar .in { max-width: 960px; margin: 0 auto; padding: 4px 12px; display: flex; justify-content: space-between; flex-wrap: wrap; }
+.head { max-width: 960px; margin: 0 auto; padding: 12px; display: flex; align-items: flex-end; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.head .logo { font-size: 34px; font-weight: 700; color: #b80000; letter-spacing: 2px; line-height: 1.2; }
+.head .logo small { display: block; font: 12px/1.5 "Microsoft YaHei", sans-serif; color: #888; letter-spacing: 0; font-weight: 400; }
+.search { font: 12px/1.8 "Microsoft YaHei", sans-serif; color: #666; }
+.search input { border: 1px solid #bbb; padding: 3px 6px; width: 150px; font-size: 12px; }
+.search button { border: 1px solid #b80000; background: #b80000; color: #fff; padding: 3px 10px; font-size: 12px; cursor: pointer; }
+.nav { background: #1f5fa8; font: 14px/2.4 "Microsoft YaHei", sans-serif; }
+.nav .in { max-width: 960px; margin: 0 auto; padding: 0 12px; display: flex; flex-wrap: wrap; gap: 20px; }
+.nav a { color: #fff; }
+.crumb { max-width: 960px; margin: 10px auto 0; padding: 0 12px; font: 12px/1.8 "Microsoft YaHei", sans-serif; color: #888; }
+.layout { max-width: 960px; margin: 10px auto 0; padding: 0 12px; display: flex; gap: 24px; align-items: flex-start; }
+.main { flex: 1; min-width: 0; }
+.side { width: 250px; flex: none; }
+article h1 { font-size: 26px; line-height: 1.5; margin: 6px 0 10px; text-align: center; }
+article .info { font: 12px/1.8 "Microsoft YaHei", sans-serif; color: #888; text-align: center; border-bottom: 1px solid #e5e5e5; padding-bottom: 8px; margin-bottom: 14px; }
+article p { margin: 0 0 1em; text-indent: 2em; font-size: 16.5px; }
+.side .box { border: 1px solid #ddd; margin-bottom: 14px; }
+.side .box h3 { margin: 0; background: #f6f6f6; border-bottom: 1px solid #ddd; padding: 6px 10px; font: 700 14px/1.6 "Microsoft YaHei", sans-serif; color: #333; }
+.side ul { list-style: none; margin: 0; padding: 8px 10px; font: 13px/1.9 "Microsoft YaHei", sans-serif; }
+.side li { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.newslist { list-style: none; padding: 0; margin: 0; }
+.newslist li { border-bottom: 1px dashed #e0e0e0; padding: 8px 0; font-size: 15.5px; display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.newslist small { color: #999; font: 12px/1.8 "Microsoft YaHei", sans-serif; }
+.foot { max-width: 960px; margin: 24px auto 30px; padding: 12px; border-top: 1px solid #ddd; font: 12px/1.9 "Microsoft YaHei", sans-serif; color: #888; text-align: center; }
+@media (max-width: 760px) {
+  .layout { flex-direction: column; }
+  .side { width: 100%; }
+  .head .logo { font-size: 26px; }
+  article h1 { font-size: 21px; }
+}
