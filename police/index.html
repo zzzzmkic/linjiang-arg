@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>案件查询 - 临江市公安局网上警务室</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="top">
+  <div class="in">
+    <span>临江市公安局 · 网上警务室</span>
+    <span>2009年11月12日 星期四　|　报警电话：110</span>
+  </div>
+</div>
+
+<div class="head">
+  <div class="in">
+    <div class="logo">
+      <div class="badge">警</div>
+      <div class="txt"><b>临江市公安局</b><small>LINJIANG PUBLIC SECURITY BUREAU</small></div>
+    </div>
+  </div>
+</div>
+
+<div class="nav">
+  <div class="in">
+    <a href="index.html">首页</a>
+    <a href="index.html">警务公开</a>
+    <a href="index.html">网上办事</a>
+    <a href="index.html">警情通报</a>
+    <a href="index.html">案件查询</a>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="crumb">首页 &raquo; 网上办事 &raquo; 案件查询</div>
+
+  <div class="box">
+    <h1>案件查询</h1>
+    <p class="sub">临江市公安局网上办事大厅</p>
+
+    <p style="text-indent:0;font-size:14px;">您可以通过受案编号查询案件受理情况。受案编号为 6 位数字，印在报案回执右上角。</p>
+
+    <div class="searchbox">
+      <form onsubmit="event.preventDefault(); queryCase();">
+        <label for="case-no" style="font-size:14px;">受案编号：</label>
+        <input id="case-no" type="text" inputmode="numeric" maxlength="10" autocomplete="off" placeholder="请输入受案编号">
+        <button type="submit">查询</button>
+      </form>
+      <p class="msg" id="msg"></p>
+    </div>
+
+    <h2>警情通报</h2>
+    <ul class="list">
+      <li><a href="#">2009年11月上半月全市治安警情通报</a><small>2009-11-12</small></li>
+      <li><a href="#">关于临江大桥检修期间部分路段交通管制的通告</a><small>2009-11-05</small></li>
+      <li><a href="#">2009年10月全市火灾情况通报</a><small>2009-11-03</small></li>
+      <li><a href="#">关于换发第二代居民身份证的通知</a><small>2009-10-20</small></li>
+    </ul>
+  </div>
+</div>
+
+<div class="foot">
+  临江市公安局 版权所有　地址：临江市人民路 108 号　电话：0579-8866 1100<br>
+  报警电话：110　|　临公网安备 2009001 号
+</div>
+
+<script>
+(function () {
+  var KEY = 'lj-arg-v1';
+  function flags() {
+    try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; }
+  }
+  window.queryCase = function () {
+    var input = document.getElementById('case-no');
+    var msg = document.getElementById('msg');
+    var v = String(input.value || '').replace(/\D/g, '');
+    if (v === '110607') {
+      var f = flags();
+      f.case = 1;
+      try { localStorage.setItem(KEY, JSON.stringify(f)); } catch (e) {}
+      msg.style.color = '#234f9e';
+      msg.textContent = '查询成功，正在打开…';
+      setTimeout(function () { location.href = 'result.html'; }, 500);
+    } else {
+      msg.style.color = '#c33';
+      msg.textContent = v ? '没有找到相关记录，请核对受案编号。' : '请输入受案编号。';
+    }
+  };
+})();
+</script>
+</body>
+</html>

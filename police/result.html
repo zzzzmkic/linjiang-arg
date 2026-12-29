@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>情况通报 - 临江市公安局网上警务室</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="top">
+  <div class="in">
+    <span>临江市公安局 · 网上警务室</span>
+    <span>2009年11月12日 星期四　|　报警电话：110</span>
+  </div>
+</div>
+
+<div class="head">
+  <div class="in">
+    <div class="logo">
+      <div class="badge">警</div>
+      <div class="txt"><b>临江市公安局</b><small>LINJIANG PUBLIC SECURITY BUREAU</small></div>
+    </div>
+  </div>
+</div>
+
+<div class="nav">
+  <div class="in">
+    <a href="index.html">首页</a>
+    <a href="index.html">警务公开</a>
+    <a href="index.html">网上办事</a>
+    <a href="index.html">警情通报</a>
+    <a href="index.html">案件查询</a>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="crumb">首页 &raquo; <a href="index.html" style="color:#234f9e;">案件查询</a> &raquo; 查询结果</div>
+
+  <div class="box">
+    <div id="locked">
+      <h1>案件查询</h1>
+      <p style="text-indent:0;">请先在<a href="index.html">案件查询</a>页面输入受案编号。</p>
+    </div>
+
+    <div id="doc" class="hidden">
+      <h1>关于临江三中一女生离家出走的情况通报</h1>
+      <p class="sub">临公受〔2009〕110607 号　|　2009-11-10</p>
+
+      <p>2009年11月7日凌晨，我局接到临江三中高三学生周雯（女，17岁）家人报案，称其于11月6日晚离开学校后未归。接报后，我局立即组织警力开展查找。</p>
+      <p>经查，11月6日21时50分许，周雯独自在临江旧车站乘坐临江至省城的末班客车离开，未发现被侵害迹象。11月9日，周雯已在省城与其母亲取得联系，并表示系因家庭原因自行离家，不愿返回。11月10日，其家人已将其接回。</p>
+      <p>此事不构成案件。感谢广大市民对公安工作的关心。</p>
+
+      <div class="stamp">
+        <b>临江市公安局</b>
+        二〇〇九年十一月十日
+      </div>
+
+      <hr style="border:0;border-top:1px solid #e5eaf1;margin:22px 0 6px;">
+      <h2>后记</h2>
+      <p>2010年寒假过后，临江三中校刊《青藤》第13期登了一则短短的启事：《青藤下的留言》作者周雯已转学至省城。</p>
+      <p>2010年6月，临江旧车站剩下的站台也拆了。有人在临江人论坛问起她，一个叫「八点以后的天台」的账号只回了四个字：“我挺好的。”</p>
+
+      <p style="text-indent:0;margin-top:18px;"><b>（完）</b></p>
+      <p class="back" style="text-indent:0;"><a href="../bbs/index.html">&laquo; 回到临江人论坛</a></p>
+    </div>
+  </div>
+</div>
+
+<div class="foot">
+  临江市公安局 版权所有　地址：临江市人民路 108 号　电话：0579-8866 1100<br>
+  报警电话：110　|　临公网安备 2009001 号
+</div>
+
+<script>
+(function () {
+  try {
+    var f = JSON.parse(localStorage.getItem('lj-arg-v1') || '{}') || {};
+    if (f.case) {
+      document.getElementById('locked').classList.add('hidden');
+      document.getElementById('doc').classList.remove('hidden');
+    }
+  } catch (e) {}
+})();
+</script>
+</body>
+</html>
