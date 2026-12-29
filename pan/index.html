@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>青藤-2009 - 临江网盘</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="top">
+  <div class="in">
+    <span>临江网盘 · 免费存储，随时下载</span>
+    <span><a href="#">首页</a>　|　<a href="#">我的网盘</a>　|　<a href="#">帮助</a></span>
+  </div>
+</div>
+
+<div class="card">
+  <h1>青藤-2009　（资料备份）</h1>
+  <p class="by">分享者：青藤下　·　分享时间：2009-11-06　·　浏览 41 次</p>
+
+  <p class="eye">此链接已加密，请输入提取码：</p>
+  <div class="code-row">
+    <input id="code" type="text" maxlength="8" inputmode="numeric" autocomplete="off" placeholder="提取码" aria-label="提取码">
+    <button type="button" onclick="checkCode()">提取文件</button>
+  </div>
+  <p class="msg" id="msg"></p>
+
+  <div class="modal hidden" id="files">
+    <h2>青藤-2009 / 文件列表</h2>
+    <ul class="files">
+      <li><a href="../chat/index.html">与阿哲的聊天记录_1106.txt</a><span class="sz">12 KB</span></li>
+      <li><span>README.txt</span><span class="sz">1 KB</span></li>
+      <li><span>校报第12期_排版稿.doc</span><span class="sz">48 KB</span></li>
+      <li><span>旧车站.jpg</span><span class="sz">216 KB</span></li>
+    </ul>
+    <div class="note">
+      <b>README.txt</b><br>
+      网盘里就这点东西。看到这里的人，谢谢你。别告诉我爸。　—— 雯
+    </div>
+  </div>
+</div>
+
+<div class="foot">
+  临江网盘　&copy; 2009　·　本服务永久免费　|　客服电话：0579-8866 8123
+</div>
+
+<script>
+(function () {
+  var KEY = 'lj-arg-v1';
+  function getFlags() {
+    try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; }
+  }
+  function markPan() {
+    var f = getFlags();
+    f.pan = 1;
+    try { localStorage.setItem(KEY, JSON.stringify(f)); } catch (e) {}
+  }
+  function showFiles() {
+    document.getElementById('files').classList.remove('hidden');
+    document.getElementById('msg').textContent = '';
+  }
+  window.checkCode = function () {
+    var input = document.getElementById('code');
+    var msg = document.getElementById('msg');
+    var v = String(input.value || '').trim();
+    if (v === '1106') {
+      markPan();
+      showFiles();
+    } else {
+      msg.textContent = v ? '提取码错误，请重新输入。' : '请输入提取码。';
+    }
+  };
+  document.getElementById('code').addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') checkCode();
+  });
+  if (getFlags().pan) showFiles();
+})();
+</script>
+</body>
+</html>

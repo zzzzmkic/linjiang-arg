@@ -1,0 +1,27 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f3f7fc; color: #333; font: 14px/1.8 "Microsoft YaHei", "PingFang SC", sans-serif; }
+a { color: #2761c9; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.top { background: #2761c9; color: #fff; font-size: 13px; }
+.top .in { max-width: 860px; margin: 0 auto; padding: 8px 12px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px; }
+.top a { color: #fff; }
+.card { max-width: 640px; margin: 30px auto 10px; background: #fff; border: 1px solid #dbe5f2; padding: 22px 24px; }
+.card h1 { font-size: 19px; margin: 0 0 4px; line-height: 1.5; font-weight: 700; }
+.card .by { font-size: 12px; color: #999; margin: 0 0 16px; }
+.eye { font-size: 12px; color: #666; margin: 0 0 4px; }
+.code-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin: 8px 0 4px; }
+.code-row input { flex: 1; min-width: 120px; max-width: 200px; border: 1px solid #b9cbe6; padding: 6px 8px; font-size: 14px; font-family: inherit; outline: none; }
+.code-row button { border: 0; background: #2761c9; color: #fff; padding: 7px 18px; font-size: 14px; font-family: inherit; cursor: pointer; }
+.code-row button:hover { background: #1c4fa8; }
+.msg { min-height: 1.5em; font-size: 13px; color: #c33; margin: 4px 0 0; }
+.modal { border-top: 1px solid #e3ebf7; margin-top: 16px; padding-top: 12px; }
+.modal h2 { font-size: 15px; margin: 0 0 8px; color: #2761c9; }
+.files { list-style: none; margin: 0; padding: 0; border-top: 1px solid #eee; }
+.files li { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; border-bottom: 1px dashed #e3e8f0; padding: 8px 2px; font-size: 14px; }
+.files .sz { font-size: 12px; color: #999; }
+.hidden { display: none; }
+.note { background: #f7faff; border: 1px dashed #cddcf2; padding: 9px 12px; font-size: 13px; line-height: 1.9; margin-top: 12px; }
+.foot { max-width: 860px; margin: 16px auto 30px; padding: 0 12px; text-align: center; font-size: 12px; color: #999; line-height: 1.9; }
+@media (max-width: 600px) {
+  .card { margin: 14px 10px 10px; padding: 16px 14px; }
+}

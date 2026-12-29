@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>二手交易 - 临江同城信息网</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="top">
+  <div class="in">
+    <span>临江同城信息网 · 免费发布 本地信息</span>
+    <span>您好，游客　|　<a href="#">登录</a>　|　<a href="#">免费注册</a></span>
+  </div>
+</div>
+
+<div class="head">
+  <div class="in">
+    <div class="logo">临江同城<small>分类信息 · 临江人的生活帮手</small></div>
+    <div class="search">
+      <input id="q" type="text" placeholder="搜二手、房屋、招聘…" aria-label="搜索信息">
+      <button type="button" onclick="doSearch()">搜索</button>
+    </div>
+  </div>
+</div>
+
+<div class="nav">
+  <div class="in">
+    <a href="index.html">首页</a>
+    <a href="index.html" class="cur">二手交易</a>
+    <a href="#">房屋租售</a>
+    <a href="#">招聘求职</a>
+    <a href="#">车辆买卖</a>
+    <a href="#">寻人寻物</a>
+    <a href="#">同城活动</a>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="crumb">临江同城 &raquo; 二手交易 &raquo; 最新信息</div>
+
+  <div class="box">
+    <div class="hd"><span>最新二手信息</span><small>共 8 条</small></div>
+    <ul class="list" id="list">
+      <li data-title="旧相机 相机 车票 出售 三中">
+        <span class="ttl"><a href="item-camera.html">【出售】旧相机 一台（附赠车票夹）</a></span>
+        <span class="price">50 元</span>
+        <span class="where">临江三中附近 · 2009-11-06</span>
+      </li>
+      <li data-title="自行车 二手 八成新">
+        <span class="ttl"><a href="#">【出售】自行车 八成新</a></span>
+        <span class="price">120 元</span>
+        <span class="where">临江路 · 2009-11-05</span>
+      </li>
+      <li data-title="高三 复习资料 全套 教辅">
+        <span class="ttl"><a href="#">【出售】高三复习资料 全套</a></span>
+        <span class="price">30 元</span>
+        <span class="where">临江三中 · 2009-11-04</span>
+      </li>
+      <li data-title="收音机 二手">
+        <span class="ttl"><a href="#">【出售】收音机 一台</a></span>
+        <span class="price">20 元</span>
+        <span class="where">城东 · 2009-11-03</span>
+      </li>
+      <li data-title="电饭锅 九成新">
+        <span class="ttl"><a href="#">【出售】电饭锅 九成新</a></span>
+        <span class="price">40 元</span>
+        <span class="where">城南 · 2009-11-02</span>
+      </li>
+      <li data-title="MP3 播放器 64M 二手">
+        <span class="ttl"><a href="#">【出售】MP3 播放器 64M</a></span>
+        <span class="price">35 元</span>
+        <span class="where">河西 · 2009-11-01</span>
+      </li>
+      <li data-title="台灯 护眼 二手">
+        <span class="ttl"><a href="#">【出售】台灯 护眼</a></span>
+        <span class="price">10 元</span>
+        <span class="where">临江三中 · 2009-10-30</span>
+      </li>
+      <li data-title="课桌 一张 二手">
+        <span class="ttl"><a href="#">【出售】课桌 一张</a></span>
+        <span class="price">15 元</span>
+        <span class="where">临江二中附近 · 2009-10-28</span>
+      </li>
+    </ul>
+    <div class="empty hide" id="empty">没有找到相关的信息，换个词试试。</div>
+  </div>
+</div>
+
+<div class="foot">
+  临江同城信息网　&copy; 2009　·　本站信息由用户自行发布，交易请注意核实<br>
+  客服电话：0579-8866 3300　|　临ICP备05007788号
+</div>
+
+<script>
+function doSearch() {
+  var q = (document.getElementById('q').value || '').trim().toLowerCase();
+  var items = document.querySelectorAll('#list li');
+  var shown = 0;
+  for (var i = 0; i < items.length; i++) {
+    var text = (items[i].getAttribute('data-title') + ' ' + items[i].textContent).toLowerCase();
+    var hit = !q || text.indexOf(q) !== -1;
+    items[i].classList.toggle('hide', !hit);
+    if (hit) shown++;
+  }
+  document.getElementById('empty').classList.toggle('hide', shown > 0);
+}
+document.getElementById('q').addEventListener('keydown', function (e) {
+  if (e.key === 'Enter') doSearch();
+});
+</script>
+</body>
+</html>
